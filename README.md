@@ -108,3 +108,7 @@ The numbers above are examples, not real prices. Each one is US dollars per mill
 ## For developers
 
 `claude plugin validate .` checks the plugin. `claude plugin test .` runs the tests.
+
+## License
+
+[MIT](LICENSE)
