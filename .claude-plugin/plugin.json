@@ -1,0 +1,7 @@
+{
+  "name": "tally-up",
+  "version": "0.4.0",
+  "description": "A small bar above the prompt: plan limits, conversation size, estimated cost today and this session, subagents, and what Claude looked up or changed. Turn each part on or off.",
+  "author": { "name": "Sean Staggs" },
+  "types": "./types/index.d.ts"
+}

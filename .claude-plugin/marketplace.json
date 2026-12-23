@@ -1,0 +1,5 @@
+{
+  "name": "sean-staggs",
+  "owner": { "name": "Sean Staggs" },
+  "plugins": [{ "name": "tally-up", "source": "./" }]
+}
