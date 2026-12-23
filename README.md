@@ -1,5 +1,7 @@
 # Tally Up
 
+![The Tally Up bar with sample numbers: three meters for the 5-hour limit, the weekly limit and the chat size, with cost, tokens and agent time below them, and snow falling behind.](tally-up.png)
+
 Tally Up adds a small bar above the prompt in Claude Code. It shows how close you are to your plan limits, what your work with Claude has used, and what Claude looked up or changed for you. It also warns you about things that are easy to miss, such as a conversation that is getting long.
 
 You choose what it shows. Every part has its own on/off switch.
@@ -33,7 +35,7 @@ A **turn** is one round of work by Claude, usually one message from you and the 
 
 ## Install
 
-You need Claude Code. The repository is private: you need access to it, and your computer must be signed in to GitHub.
+You need Claude Code.
 
 1. In the terminal, start Claude Code and send these two lines, one at a time:
 
